@@ -25,6 +25,8 @@
 <!--PROJECTS:START-->
 | Proyecto | Descripción | Lenguaje | ★ |
 |---|---|---|---|
+| [**proyecto-git-intro**](https://github.com/themanoftheredshadow/proyecto-git-intro) | Sin descripción todavía | - | 0 |
+| [**repo**](https://github.com/themanoftheredshadow/repo) | Sin descripción todavía | - | 0 |
 | [**previwerpdf**](https://github.com/themanoftheredshadow/previwerpdf) | Extensión de navegador. | JavaScript | 0 |
 | [**picoducky-2w**](https://github.com/themanoftheredshadow/picoducky-2w) | Proyecto Pico Ducky 2 W | Python | 1 |
 | [**f-devops-lab**](https://github.com/themanoftheredshadow/f-devops-lab) | Laboratorio basico administración, DevOps junto a Docker | Dockerfile | 0 |
